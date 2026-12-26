@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dummy Testing Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #2563eb;
+        }
+
+        p {
+            color: #555;
+        }
+
+        button {
+            padding: 12px 24px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        input {
+            padding: 12px;
+            width: 80%;
+            margin: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Welcome to Dummy Test Page</h1>
+
+        <p>This is a sample HTML page for testing purposes.</p>
+
+        <input type="text" id="username"
+               placeholder="Enter your name">
+
+        <br>
+
+        <button onclick="showMessage()">
+            Click Me
+        </button>
+
+        <h3 id="output">Output will appear here.</h3>
+    </div>
+
+    <script>
+        function showMessage() {
+            let name = document.getElementById("username").value;
+
+            if (name.trim() === "") {
+                document.getElementById("output").innerText =
+                    "Please enter your name!";
+            } else {
+                document.getElementById("output").innerText =
+                    "Hello, " + name + "! HTML is working perfectly.";
+            }
+        }
+
+        console.log("Dummy HTML page loaded successfully!");
+    </script>
+
+</body>
+</html>
